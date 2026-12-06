@@ -31,7 +31,7 @@ Swift · SwiftUI · TypeScript · Python
 <!-- OWN_REPOS:START -->
 | 仓库 | 最近更新 | 说明 |
 |:---|:---:|---|
-| 🔒 **Monica** | `2026‑12‑06 00:00` | — |
+| 🔒 **Monica** | `2026‑12‑06 20:22` | — |
 | 🔒 **rea_chu** | `2026‑12‑05 10:59` | — |
 | 🔒 **oneday** | `2026‑11‑22 18:10` | OneDay macOS 本地优先生活记录工具 |
 | 🔒 **lumax** | `2026‑11‑20 23:08` | Lumax — personal AI desktop agent (based on open-source P… |
