@@ -31,16 +31,11 @@ Swift · SwiftUI · TypeScript · Python
 <!-- OWN_REPOS:START -->
 | 仓库 | 最近更新 | 说明 |
 |:---|:---:|---|
-| 🔒 **Monica** | `2026‑12‑07 09:19` | — |
-| 🔒 **rea_chu** | `2026‑12‑05 10:59` | — |
 | 🔒 **oneday** | `2026‑11‑22 18:10` | OneDay macOS 本地优先生活记录工具 |
 | 🔒 **lumax** | `2026‑11‑20 23:08` | Lumax — personal AI desktop agent (based on open-source P… |
 | [Quiet](https://github.com/chudengchutx/Quiet) | `2026‑11‑18 09:19` | Blazing-fast native notes app for macOS & Windows. Rust +… |
 | 🔒 **personal-website** | `2026‑11‑06 14:50` | 个人作品集 CMS：前台展示与后台编辑，Next.js + Supabase |
 | 🔒 **jianlitong** | `2026‑11‑03 14:02` | 简历通：原生 macOS SwiftUI 简历编辑器 |
-| 🔒 **project-archive** | `2026‑11‑02 12:39` | — |
-| 🔒 **hecaitou-fetch** | `2026‑11‑02 12:39` | — |
-| 🔒 **OneDay-iOS** | `2026‑11‑02 12:36` | — |
 | 🔒 **OneDayCapture** | `2026‑11‑02 12:36` | 一日一拍：iPhone 视频日记拍摄、提词、字幕校对与成片导出 |
 | [Shotbox](https://github.com/chudengchutx/Shotbox) | `2026‑11‑01 18:33` | macOS screenshot & annotation tool — an open-source take … |
 | 🔒 **AI-Product-Learning-Journey** | `2026‑10‑22 22:33` | AI Product Learning Journey · 私人学习站 |
@@ -49,7 +44,6 @@ Swift · SwiftUI · TypeScript · Python
 | 🔒 **lumax-legacy** | `2026‑10‑22 10:32` | Lumax — personal AI desktop agent (based on open-source P… |
 | 🔒 **Markdown** | `2026‑10‑08 20:16` | 原生 macOS Markdown 阅读、编辑与分享工具 |
 | [Markdown-Releases](https://github.com/chudengchutx/Markdown-Releases) | `2026‑10‑08 20:11` | Markdown 客户端发布通道（应用内更新源，不含源码） |
-| 🔒 **Monica-legacy** | `2026‑10‑08 10:19` | — |
 | 🔒 **jieping-zhushou** | `2026‑09‑20 22:02` | 截屏助手 · macOS 菜单栏会议 PPT 自动跟拍 + 智能去重 + 一键合成 PDF（纯本地） |
 | 🔒 **obsidian-shiyi** | `2026‑09‑04 12:26` | 拾遗库 Obsidian 装修包：Cupertino + 暖纸 CSS、Bento 首页、自写插件。不含笔记和密钥。 |
 | 🔒 **cola-design-demo** | `2026‑09‑04 12:21` | ColaOS 视觉设计系统复刻 Demo：奶油纸底 + 可乐橙 + 暖棕阴影。含五界面、亮暗双主题、生产环境实测 … |
