@@ -45,7 +45,6 @@ Swift · SwiftUI · TypeScript · Python
 | [Shotbox](https://github.com/chudengchutx/Shotbox) | `2026‑11‑01 18:33` | macOS screenshot & annotation tool — an open-source take … |
 | 🔒 **AI-Product-Learning-Journey** | `2026‑10‑22 22:33` | AI Product Learning Journey · 私人学习站 |
 | 🔒 **peek** | `2026‑10‑22 22:32` | Peek：macOS 贴顶侧边栏，搜索链接、查看 GitHub |
-| 🔒 **movie_tool** | `2026‑10‑22 19:25` | — |
 | 🔒 **linglipin** | `2026‑10‑22 19:21` | 小区拼单不用愁，「邻里拼」来帮你分忧。一键AI识别商品信息，自动统计费用，告别群内统计乱象，轻松搞定小区拼单。 |
 | 🔒 **lumax-legacy** | `2026‑10‑22 10:32` | Lumax — personal AI desktop agent (based on open-source P… |
 | 🔒 **Markdown** | `2026‑10‑08 20:16` | 原生 macOS Markdown 阅读、编辑与分享工具 |
@@ -65,7 +64,6 @@ Swift · SwiftUI · TypeScript · Python
 | [ai-personal-tools](https://github.com/chudengchutx/ai-personal-tools) | `2026‑05‑05 18:53` | AI-assisted personal tools: membership price parser, job … |
 | 🔒 **claude-code-history** | `2026‑04‑15 20:09` | Claude Code 对话与工作上下文备份，换机后续上 |
 | 🔒 **magic** | `2026‑04‑15 18:24` | Magic Resume：在线简历编辑，实时预览、主题与 PDF 导出 |
-| 🔒 **movie** | `2026‑04‑15 13:49` | 电影资源自动搜索、转存夸克并下载到极空间 NAS |
 | 🔒 **EnglishDiary** | `2026‑04‑14 18:11` | 英语学习日记 iOS App — SwiftUI + SQLite + iCloud 同步 |
 | 🔒 **learning-English** | `2026‑04‑14 15:51` | 阿布英语学习日记：生成课程、导入学习并追踪进度 |
 <!-- OWN_REPOS:END -->

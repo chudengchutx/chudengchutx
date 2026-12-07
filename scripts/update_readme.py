@@ -16,6 +16,10 @@ OWNER = "chudengchutx"
 README = os.path.join(os.path.dirname(__file__), "..", "README.md")
 TOKEN = os.environ.get("PROFILE_TOKEN") or os.environ.get("GITHUB_TOKEN", "")
 FORK_LIMIT = 8
+# 主页不展示电影资源项目。只认仓库名 movie / movie_tool，或说明里的「电影资源」，
+# 以免误伤名字或用途无关的仓库（例如视频播放器 iina）。
+HIDDEN_REPO_NAMES = frozenset({"movie", "movie_tool"})
+HIDDEN_DESCRIPTION = "电影资源"
 
 
 def fetch_repos():
@@ -60,6 +64,22 @@ def table(rows):
     return head + "\n" + "\n".join(rows)
 
 
+def is_hidden(repo):
+    """电影资源项目不进榜：仓库名，或说明正文里写了「电影资源」。"""
+    name = (repo.get("name") or "").casefold()
+    if name in HIDDEN_REPO_NAMES:
+        return True
+    return HIDDEN_DESCRIPTION in (repo.get("description") or "")
+
+
+def listed_repos(repos):
+    """自有仓库全列、Fork 取最近若干；两者都先去掉电影资源项目。"""
+    visible = [r for r in repos if not is_hidden(r)]
+    own = [r for r in visible if not r["fork"] and r["name"] != OWNER]
+    forks = [r for r in visible if r["fork"]][:FORK_LIMIT]
+    return own, forks
+
+
 def splice(text, marker, content):
     """替换 START/END 标记间内容；标记不存在则整段追加到文末。"""
     pat = re.compile(rf"(<!-- {marker}:START -->\n).*?(<!-- {marker}:END -->)", re.S)
@@ -68,19 +88,25 @@ def splice(text, marker, content):
     return text + f"\n<!-- {marker}:START -->\n{content}\n<!-- {marker}:END -->\n"
 
 
-repos = fetch_repos()
-own = [r for r in repos if not r["fork"] and r["name"] != OWNER]
-forks = [r for r in repos if r["fork"]][:FORK_LIMIT]
+def render(readme, repos):
+    own, forks = listed_repos(repos)
+    new = splice(splice(readme, "OWN_REPOS", table([cell(r) for r in own])),
+                 "FORKS", table([cell(r) for r in forks]))
+    return new, own, forks
 
-path = os.path.abspath(README)
-with open(path, encoding="utf-8") as f:
-    readme = f.read()
 
-new = splice(splice(readme, "OWN_REPOS", table([cell(r) for r in own])),
-             "FORKS", table([cell(r) for r in forks]))
-if new == readme:
-    print("榜单无变化，跳过")
-else:
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(new)
-    print(f"榜单已更新：自有 {len(own)} 个，fork {len(forks)} 个")
+def main():
+    path = os.path.abspath(README)
+    with open(path, encoding="utf-8") as f:
+        readme = f.read()
+    new, own, forks = render(readme, fetch_repos())
+    if new == readme:
+        print("榜单无变化，跳过")
+    else:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(new)
+        print(f"榜单已更新：自有 {len(own)} 个，fork {len(forks)} 个")
+
+
+if __name__ == "__main__":
+    main()
