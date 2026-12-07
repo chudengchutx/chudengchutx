@@ -20,6 +20,8 @@ FORK_LIMIT = 8
 # 以免误伤名字或用途无关的仓库（例如视频播放器 iina）。
 HIDDEN_REPO_NAMES = frozenset({"movie", "movie_tool"})
 HIDDEN_DESCRIPTION = "电影资源"
+# 说明整段为空，或只是占位破折号。句子中间的破折号（如 “Lumax — personal …”）不算。
+BLANK_DESCRIPTIONS = frozenset({"", "-", "—", "–", "−", "―", "－"})
 
 
 def fetch_repos():
@@ -64,8 +66,16 @@ def table(rows):
     return head + "\n" + "\n".join(rows)
 
 
+def is_blank_description(repo):
+    """说明列会渲染成空或单独的 — / -。"""
+    text = (repo.get("description") or "").replace("|", "\\|").strip()
+    return text in BLANK_DESCRIPTIONS
+
+
 def is_hidden(repo):
-    """电影资源项目不进榜：仓库名，或说明正文里写了「电影资源」。"""
+    """不进榜：没有说明，或是电影资源项目。"""
+    if is_blank_description(repo):
+        return True
     name = (repo.get("name") or "").casefold()
     if name in HIDDEN_REPO_NAMES:
         return True
@@ -73,7 +83,7 @@ def is_hidden(repo):
 
 
 def listed_repos(repos):
-    """自有仓库全列、Fork 取最近若干；两者都先去掉电影资源项目。"""
+    """自有仓库全列、Fork 取最近若干；两者都先去掉无说明和电影资源项目。"""
     visible = [r for r in repos if not is_hidden(r)]
     own = [r for r in visible if not r["fork"] and r["name"] != OWNER]
     forks = [r for r in visible if r["fork"]][:FORK_LIMIT]
