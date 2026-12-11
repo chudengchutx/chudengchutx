@@ -31,7 +31,7 @@ Swift · SwiftUI · TypeScript · Python
 <!-- OWN_REPOS:START -->
 | 仓库 | 最近更新 | 说明 |
 |:---|:---:|---|
-| [Quiet](https://github.com/chudengchutx/Quiet) | `2026‑12‑09 22:49` | Blazing-fast native notes app for macOS & Windows. Rust +… |
+| [Quiet](https://github.com/chudengchutx/Quiet) | `2026‑12‑10 22:27` | Blazing-fast native notes app for macOS & Windows. Rust +… |
 | 🔒 **oneday** | `2026‑11‑22 18:10` | OneDay macOS 本地优先生活记录工具 |
 | 🔒 **lumax** | `2026‑11‑20 23:08` | Lumax — personal AI desktop agent (based on open-source P… |
 | 🔒 **personal-website** | `2026‑11‑06 14:50` | 个人作品集 CMS：前台展示与后台编辑，Next.js + Supabase |
