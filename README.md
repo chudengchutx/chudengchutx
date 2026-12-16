@@ -65,6 +65,7 @@ Swift · SwiftUI · TypeScript · Python
 <!-- FORKS:START -->
 | 仓库 | 最近更新 | 说明 |
 |:---|:---:|---|
+| [tonenote](https://github.com/chudengchutx/tonenote) | `2026‑12‑15 16:49` | Open-source Brand House Design System (React 19, Tailwind… |
 | [antigravity-hakimi](https://github.com/chudengchutx/antigravity-hakimi) | `2026‑12‑09 17:23` | macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCo… |
 | [cicada](https://github.com/chudengchutx/cicada) | `2026‑11‑03 16:19` | 知了 Cicada · 任意会议与直播的实时字幕、同声传译、AI 会议纪要（macOS）。Live subtitl… |
 | [magic-resume](https://github.com/chudengchutx/magic-resume) | `2026‑11‑02 12:36` | 基于魔方简历二次开发 |
@@ -72,5 +73,4 @@ Swift · SwiftUI · TypeScript · Python
 | [memmy-agent](https://github.com/chudengchutx/memmy-agent) | `2026‑10‑22 10:39` | 🍙  A personal AI agent & local memory hub for all AI agen… |
 | [Proma](https://github.com/chudengchutx/Proma) | `2026‑10‑22 10:29` | 把最丝滑的通用 Agent 体验带进你的工作流，为 100x 专业用户而生的未来产品，正在实现 proactive… |
 | [oil-find](https://github.com/chudengchutx/oil-find) | `2026‑10‑09 16:48` | 苹果版的 Everything：按 ⇧⌘F，输入即出结果。 |
-| [AIHOT](https://github.com/chudengchutx/AIHOT) | `2026‑10‑01 13:34` | 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。 |
 <!-- FORKS:END -->
