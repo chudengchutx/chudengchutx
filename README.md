@@ -65,6 +65,7 @@ Swift · SwiftUI · TypeScript · Python
 <!-- FORKS:START -->
 | 仓库 | 最近更新 | 说明 |
 |:---|:---:|---|
+| [sip](https://github.com/chudengchutx/sip) | `2026‑12‑23 10:16` | Sip 细品 · 在 Mac 上读 RSS 和电子书，逐句听播客，重温划线与生词。 \| A native mac… |
 | [tonenote](https://github.com/chudengchutx/tonenote) | `2026‑12‑15 16:49` | Open-source Brand House Design System (React 19, Tailwind… |
 | [antigravity-hakimi](https://github.com/chudengchutx/antigravity-hakimi) | `2026‑12‑09 17:23` | macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCo… |
 | [flyingmouse-format](https://github.com/chudengchutx/flyingmouse-format) | `2026‑11‑09 13:50` | 飞鼠格式 FlyingMouse Format - Windows 免费文件格式转换工具（离线可用，内置 FFmp… |
@@ -72,5 +73,4 @@ Swift · SwiftUI · TypeScript · Python
 | [magic-resume](https://github.com/chudengchutx/magic-resume) | `2026‑11‑02 12:36` | 基于魔方简历二次开发 |
 | [iina](https://github.com/chudengchutx/iina) | `2026‑10‑31 15:38` | The modern video player for macOS. |
 | [memmy-agent](https://github.com/chudengchutx/memmy-agent) | `2026‑10‑22 10:39` | 🍙  A personal AI agent & local memory hub for all AI agen… |
-| [Proma](https://github.com/chudengchutx/Proma) | `2026‑10‑22 10:29` | 把最丝滑的通用 Agent 体验带进你的工作流，为 100x 专业用户而生的未来产品，正在实现 proactive… |
 <!-- FORKS:END -->
